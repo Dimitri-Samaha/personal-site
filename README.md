@@ -1,6 +1,6 @@
 # Personal Site
 
-This is the Django backend of an old personal portfolio site, originally hosted as `DimitriSamaha.github.io`. Its Jekyll and GitHub Pages configuration has been removed; what remains is just the Django app that used to live alongside it.
+The Django backend of my personal portfolio site (formerly hosted as `DimitriSamaha.github.io`): a landing page app on top of MySQL.
 
 ## Apps
 - **`main`**: a single landing page app (`main/templates/main/index.html`).
